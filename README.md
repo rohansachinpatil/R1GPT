@@ -2,6 +2,8 @@
 
 > A GPT-style Transformer language model built completely from scratch in PyTorch — every component implemented by hand, from the BPE tokenizer to autoregressive text generation with temperature-controlled sampling.
 
+**[Try the R1GPT live demo](https://r1gpt-delta.vercel.app)**
+
 ---
 
 ## What Is This?
