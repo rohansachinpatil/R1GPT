@@ -1,4 +1,4 @@
-# R1GPT
+# R1GPT — GPT Transformer from Scratch
 
 > A GPT-style Transformer language model built completely from scratch in PyTorch — every component implemented by hand, from the BPE tokenizer to autoregressive text generation with temperature-controlled sampling.
 
